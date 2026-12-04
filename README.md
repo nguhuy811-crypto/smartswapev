@@ -1,6 +1,7 @@
-# SmartSwapEV — bản dùng thử mở là chạy
+# SmartSwapEV — Bản dùng thử trực tiếp trên trình duyệt
 
-Toàn bộ hệ thống 3 tầng (Backend Python + phần cứng mô phỏng + App) chạy ngay trong trình duyệt bằng Pyodide. Mã nguồn đầy đủ: https://github.com/nguhuy811-crypto/smartswapev-iot
+Mở thẳng không cần cài đặt hay đăng nhập GitHub. Toàn bộ giao diện Khách hàng, Admin NOC, tủ đổi pin & mô phỏng BMS/sự cố chạy trực tiếp trong trình duyệt bằng JavaScript thuần.
 
-- Admin: `admin@gmail.com` / `admin` · Khách: nút **Dùng thử ngay** trên màn hình đăng nhập.
-- Mỗi người truy cập có hệ thống riêng, dữ liệu lưu trong trình duyệt của họ.
+- **Khách hàng:** bấm nút **🚀 Dùng thử ngay** trên màn hình đăng nhập (tự tạo tài khoản + 50.000đ + 1 pin) hoặc chọn tài khoản mẫu.
+- **Admin NOC:** `admin@gmail.com` / `admin`
+- **Mã nguồn đầy đủ (3 tầng Python + ESP32):** https://github.com/nguhuy811-crypto/smartswapev-iot
